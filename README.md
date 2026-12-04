@@ -26,6 +26,6 @@ I use AI-assisted development to explore ideas, test changes, and turn operation
 
 ## AI Coding Activity
 
-[![AI coding token usage](https://gist.githubusercontent.com/GSL-R/284aae52f557f3eeae2a28965368bac1/raw/compact-dynamic.svg)](https://github.com/keemtj/tokenfire)
+[![AI coding activity: mascot, yearly usage, and streak](https://gist.githubusercontent.com/GSL-R/284aae52f557f3eeae2a28965368bac1/raw/scene-card-dynamic.svg)](https://github.com/keemtj/tokenfire)
 
 Estimated usage from local Claude Code and Codex logs, including cache tokens. Not a measure of cost or productivity.
