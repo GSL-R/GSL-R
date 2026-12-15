@@ -31,6 +31,14 @@ A privately operated AI companion system built around human authority, persisten
 
 </details>
 
+#### Shittim Console — In Daily Use
+
+The WebUI brings together proactive assistance, smart home automation, persistent memory, and human-controlled approvals.
+
+[![Shittim Console — actual WebUI showing heartbeat messages, device feedback, and a private diary panel](assets/shittim-console-webui.png)](assets/shittim-console-webui.png)
+
+*Actual WebUI screenshot (Sandbox view). Personal conversations and diary entries have been redacted for privacy.*
+
 > **Identity persists. Models are replaceable.**
 >
 > **Memory is inherited. Authority is not.**
